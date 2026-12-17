@@ -17,8 +17,10 @@ Started programming on a Commodore 64 in BASIC. Daily-driving Linux since Red Ha
   - [Multi-monitor & input physics](https://github.com/Atan-D-RP4/niri/pull/2): Per-monitor isolation, spring physics animations, and temporal key acceleration (fork collaboration).
 - **[noctalia-dev/noctalia](https://github.com/noctalia-dev/noctalia)** — Contributor to the customizable Wayland desktop shell (C++):
   - [PR #5543](https://github.com/noctalia-dev/noctalia/pull/5543) *(Open)*: Configurable taskbar launch feedback animations (`bounce`, `pop`, `pulse`) with unit tests.
+- **[noctalia-dev/community-umbriel-shaders](https://github.com/noctalia-dev/community-umbriel-shaders)** — Contributor to the Umbriel Wayland compositor shader library (GLSL):
+  - [PR #27](https://github.com/noctalia-dev/community-umbriel-shaders/pull/27) *(Merged)*: Add `animation/scratchpad-drop` vertical wipe shader with unshifted UVs for clean modal `dim` and `blur` backdrops.
 - **[GraphiteEditor/Graphite](https://github.com/GraphiteEditor/Graphite)** — Contributor to the node-based 2D graphics editor (Rust / WGPU):
-  - [PR #4966](https://github.com/GraphiteEditor/Graphite/pull/4966) *(Open)*: Fix infinite `SurfaceOutdated` render loop on stale WGPU surfaces under Wayland/hybrid GPUs.
+  - [PR #4966](https://github.com/GraphiteEditor/Graphite/pull/4966) *(Merged)*: Fix infinite `SurfaceOutdated` render loop on stale WGPU surfaces under Wayland/hybrid GPUs.
 - **[niri-screenshot-daemon](https://github.com/broli/niri-screenshot-daemon)** — Event-driven multi-session screenshot watchdog bridging Niri IPC to Satty with D-Bus notifications & host clipboard copy.
 - **Internal Tooling & Automation** — Building PySide6 desktop utilities, Playwright pipelines, and local LLM integrations that replaced 26+ hours/week of manual operations.
 - **Enterprise IT Delivery** — 19 years leading infrastructure, incident response, and Agile delivery across regional operations.
@@ -32,10 +34,8 @@ Started programming on a Commodore 64 in BASIC. Daily-driving Linux since Red Ha
 | **[run-proton-tui](https://github.com/broli/run-proton-tui)** | Interactive TUI launcher for running games under Proton/Wine outside Steam | `Go` `Bubbletea` `Proton` |
 | **[tachopulse](https://github.com/broli/tachopulse)** | Hardware telemetry widget for the Noctalia v5 desktop shell | `QML` `JavaScript` `Linux Sensors` |
 | **[OllamaGUI](https://github.com/broli/OllamaGUI)** | Native desktop client for streaming chat with local Ollama models | `Python` `PySide6` `Async` |
-| **[pkb-daily-logs](https://github.com/broli/pkb-daily-logs)** | Automated compliance reporting pipeline | `Python` `Playwright` |
 
 ### Links
 
-- **Portfolio:** [portfolio.ferrabone.org](https://portfolio.ferrabone.org)
+- **Portfolio:** [ferrabone.org](https://ferrabone.org)
 - **LinkedIn:** [linkedin.com/in/carlos-ferrabone](https://linkedin.com/in/carlos-ferrabone/)
-- **Email:** [carlos.ferrabone@gmail.com](mailto:carlos.ferrabone@gmail.com)
